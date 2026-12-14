@@ -115,16 +115,6 @@ export default function App() {
                   膠原電眼槍
                 </a>
               </li>
-              <li>
-                <a href="https://skinmax001.wixsite.com/skinmax/零毛孔嫩肌槍" target="_top">
-                  零毛孔嫩肌槍
-                </a>
-              </li>
-              <li>
-                <a href="https://skinmax001.wixsite.com/skinmax/5dactuallift橡筋線" target="_top">
-                  5D Actual Lift橡筋線
-                </a>
-              </li>
             </ul>
           </div>
         </CardWrapper>
